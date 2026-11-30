@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"_______a57f398e_3ecf_42a1_a6ac_33716284d924","permalink":"001","dataHash":"sha256:e362c8df3df7ff21174ccc1459ae509d5608df0e1cfff6304767242001c93de3","pbfHash":null,"pbfOptions":null,"outputKey":"OfflineCommunityResources_1"}]};
